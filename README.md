@@ -1,5 +1,7 @@
 # Bicudo
 
+*[Read this in English](README.en.md)*
+
 Um toque, uma asa.
 
 Jogo de um botão só em Unity 2022.3, na linha do Flappy Bird: o pássaro cai
